@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Echo Words — the chain-reaction word game</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="brand">ECHO WORDS <span>the chain-reaction word game</span></div>
+    <div class="timer" aria-label="Time left">
+      <div id="timerFill"></div>
+      <span id="timerText">90</span>
+    </div>
+  </header>
+  <main>
+    <section id="boardWrap">
+      <div id="chainBanner" class="chain-banner"></div>
+      <div id="board" aria-label="Letter grid"></div>
+      <div id="currentWord" class="current-word"><span id="currentText">&nbsp;</span></div>
+      <div id="controls">
+        <button id="submitBtn" type="button">Submit word</button>
+        <button id="clearBtn" type="button">Clear</button>
+        <button id="shuffleBtn" type="button">Shuffle −25</button>
+        <button id="hintBtn" type="button">Hint −15</button>
+        <button id="pauseBtn" type="button">Pause</button>
+      </div>
+    </section>
+    <aside id="side">
+      <div class="stat"><label>Score</label><b id="score">0</b></div>
+      <div class="stat"><label>Chain multiplier</label><b id="mult">×1</b><span id="chainInfo"></span></div>
+      <div class="stat"><label>Best</label><b id="best">0</b></div>
+      <div id="found">
+        <h3>Words found</h3>
+        <ol id="foundList"></ol>
+      </div>
+      <div id="message" class="message"></div>
+    </aside>
+  </main>
+  <div id="overlay" class="overlay"></div>
+</div>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
